@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thornbanner Tactics — turn-based grid battles</title>
+<meta name="description" content="Thornbanner Tactics: a complete turn-based tactics game. Six hero classes, terrain cover, damage forecasts, enemy AI, a 6-mission campaign, skirmish and endless modes.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand"><span id="brand-flag">⚑</span> THORNBANNER <span>TACTICS</span></div>
+    <div id="turn-order-wrap">
+      <div id="turn-order-label">TURN ORDER</div>
+      <div id="turn-order"></div>
+    </div>
+    <div id="top-actions">
+      <button id="btn-danger" title="Toggle enemy danger zone (D)">⚠ Danger</button>
+      <button id="btn-sound" title="Toggle sound (M)">🔊 Sound</button>
+      <button id="btn-help" title="How to play (H)">? Help</button>
+      <button id="btn-menu" title="Back to campaign menu">☰ Menu</button>
+    </div>
+  </header>
+
+  <main id="layout">
+    <section id="board-column">
+      <div id="mission-strip">
+        <div id="mission-title">Thornbanner Tactics</div>
+        <div id="objective-line">🎯 <span id="objective-text"></span></div>
+        <div id="round-line">Round <b id="round-num">1</b></div>
+      </div>
+      <div id="board-wrap">
+        <canvas id="board" width="768" height="576"></canvas>
+        <div id="phase-banner" class="hidden"></div>
+        <div id="overlay" class="hidden"></div>
+      </div>
+      <div id="hint-bar"><b class="blue">Blue</b> = move · <b class="red">red</b> = attack · hover = forecast · <b>A</b> ability · <b>Space</b> wait · <b>D</b> danger · <b>H</b> help</div>
+    </section>
+
+    <aside id="side-panel">
+      <div id="active-card" class="card"></div>
+      <div id="forecast-card" class="card"></div>
+      <div id="action-card" class="card"></div>
+      <div id="log-card" class="card">
+        <div class="card-title">⚔ Battle log</div>
+        <div id="battle-log"></div>
+      </div>
+    </aside>
+  </main>
+</div>
+<script type="module" src="main-turn-order-campaign.js"></script>
+</body>
+</html>
