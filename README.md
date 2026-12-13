@@ -1,8 +1,8 @@
 # ⚑ Thornbanner Tactics
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--turn--based--tactics--game-7a2e35)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
-[![prize pool](https://img.shields.io/badge/pot-%24100-c98a2d)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
-[![deadline](https://img.shields.io/badge/deadline-14%20Dec%202026%2023%3A00%20WIB-33412c)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/akbar9696/thornbanner-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/akbar9696/thornbanner-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 **Bounty:** https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600
 
